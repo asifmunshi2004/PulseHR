@@ -1,3 +1,14 @@
+@font-face {
+    font-family: 'Forum';
+    src: url('fonts/Forum.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'ChocolateClassicalSans';
+    src: url('fonts/ChocolateClassicalSans.ttf') format('truetype');
+}
 body{
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-family: 'ChocolateClassicalSans', serif;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Forum', serif;
 }
