@@ -3,13 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Pulse HR | Home</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>My Website</h1>
-        <p>This is a simple paragraph.</p>
+
+    <header class="container" id="header">
+        <h1>Welcome</h1>
+        <p>What would you like to do today?</p>
+    </header>
+
+    <nav class="container" id="navbar">
+        <a class="nav-item" href="index.html" aria-current="page">Home</a>
+        <a class="nav-item" href="page1.html">Attendance</a>
+        <a class="nav-item" href="page2.html">Feedback</a>
+        <a class="nav-item" href="goals.html">Goals</a>
+        <a class="nav-item" href="reviews.html">Reviews</a>
+        <a class="nav-item" href="development.html">Development</a>
+        <a class="nav-item" href="reports.html">Reports</a>
+    </nav>
+
+    <div class="container" id="maincontent">
+    <main class="dashboard">
+
+        <section id="overview">
+            <h2>My Dashboard</h2>
+            <p>Here's an overview of your performance management activities.</p>
+        </section>
+
+        <section class="dashboard-tiles">
+
+            <a class="container tile" href="page1.html">
+                <img src="icons/attendance.svg" alt="Attendance Icon">
+                <h2>Attendance</h2>
+                <p>Track attendance, view reports and manage your schedule.</p>
+            </a>
+
+            <a class="container tile" href="page2.html">
+                <h2>Feedback</h2>
+                <p>Give and receive feedback from colleagues and managers.</p>
+            </a>
+
+            <a class="container tile" href="goals.html">
+                <h2>Goals & KPIs</h2>
+                <p>Set objectives, track key results and monitor progress.</p>
+            </a>
+
+            <a class="container tile" href="reviews.html">
+                <h2>Performance Reviews</h2>
+                <p>View appraisals, complete self-assessments and track ratings.</p>
+            </a>
+
+            <a class="container tile" href="development.html">
+                <h2>Development</h2>
+                <p>Explore skill gaps, development plans and career growth.</p>
+            </a>
+
+            <a class="container tile" href="reports.html">
+                <h2>Reports & Analytics</h2>
+                <p>Understand performance trends and monitor key metrics.</p>
+            </a>
+
+        </section>
+
+    </main>
     </div>
+
 </body>
 </html>

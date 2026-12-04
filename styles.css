@@ -2,13 +2,154 @@
     font-family: 'Forum';
     src: url('fonts/Forum.ttf') format('truetype');
 }
+
 @font-face {
     font-family: 'ChocolateClassicalSans';
     src: url('fonts/ChocolateClassicalSans.ttf') format('truetype');
 }
-body{
-    font-family: 'ChocolateClassicalSans', serif;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+body {
+    font-family: 'ChocolateClassicalSans', sans-serif;
+    background: #f5f6f8;
+    color: #252b36;
+    line-height: 1.6;
+}
+
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Forum', serif;
+    font-weight: normal;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    padding: 24px;
+    background: #fff;
+    border-radius: 12px;
+}
+
+#header, #navbar, .dashboard {
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#header {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    background: #202c3c;
+    color: #fff;
+    border-radius: 0 0 0 0;
+}
+
+#header h1 {
+    font-size: 42px;
+}
+
+#header p {
+    color: #cbd3de;
+}
+
+#navbar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    padding: 4px 20px;
+    height: 36px;
+    border-radius: 0 0 0 0;
+    background: #202c3c;
+}
+
+
+.nav-item {
+    padding: 0px 10px;
+    color: #fff;
+}
+
+.nav-item:hover {
+    border-bottom: #fff solid 2px;
+}
+
+#maincontent {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1200px;
+}
+
+#overview {
+    margin-bottom: 22px;
+    padding: 10px 0;
+    background: transparent;
+}
+
+#overview h2 {
+    font-size: 32px;
+}
+
+#overview p, .tile p {
+    color: #778091;
+}
+
+.dashboard-tiles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.tile {
+    display: block;
+    min-height: 165px;
+    border: 1px solid #e8eaf0;
+    transition: 0.2s ease;
+}
+
+.tile h2 {
+    margin-bottom: 10px;
+    font-size: 26px;
+    color: #202c3c;
+}
+
+.tile:hover {
+    transform: translateY(-4px);
+    border-color: #aebdce;
+    box-shadow: 0 8px 25px #202c3c14;
+}
+
+@media (max-width: 850px) {
+    .dashboard-tiles {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #navbar {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 550px) {
+    #header, #navbar, .dashboard {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    #header {
+        margin-top: 15px;
+        padding: 25px;
+    }
+
+    #header h1 {
+        font-size: 34px;
+    }
+
+    .dashboard-tiles {
+        grid-template-columns: 1fr;
+    }
 }
